@@ -11,7 +11,7 @@ tags:
   - Risk Management
   - Reinforcement Learning
   - Deep Learning
-category: Quant Research
+category: Research
 description: "An overview of deep hedging, focusing on how hedging can be framed as a risk-aware sequential decision problem under transaction costs, liquidity constraints, and convex risk measures."
 ---
 

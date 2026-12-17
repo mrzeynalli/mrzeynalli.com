@@ -8,7 +8,7 @@ const personSchema = {
   name: "Elvin Zeynalli",
   url: SITE.website,
   image: `${SITE.website}me.jpg`,
-  jobTitle: "Quantitative Researcher & Business Analyst",
+  jobTitle: "Business Analyst",
   worksFor: {
     "@type": "Organization",
     name: "Sabanci University",
@@ -19,12 +19,12 @@ const personSchema = {
     { "@type": "CollegeOrUniversity", name: "ADA University" },
   ],
   knowsAbout: [
-    "Quantitative Research",
-    "Reinforcement Learning",
-    "Algorithmic Trading",
-    "Portfolio Optimization",
-    "Stochastic Processes",
     "Business Analytics",
+    "Operations Research",
+    "Mathematical Optimization",
+    "Business Intelligence",
+    "Reinforcement Learning",
+    "Stochastic Processes",
     "Python",
     "SQL",
   ],
@@ -50,7 +50,7 @@ const education: Entry[] = [
   {
     title: "PhD \u2014 Business Analytics & Operations Management",
     org: "Sabanci University",
-    dates: "Feb 2024 \u2014 Present",
+    dates: "Feb 2024 \u2014 Exp. 2028",
     place: "Istanbul, T\u00fcrkiye",
     primary: true,
     lines: ["GPA: 3.58 / 4.00"],
@@ -93,13 +93,13 @@ const education: Entry[] = [
 
 const experience: Entry[] = [
   {
-    title: "Researcher & Teaching Assistant",
+    title: "Researcher & Graduate Teaching Assistant",
     org: "Sabanci University",
-    dates: "Feb 2024 \u2014 Present",
+    dates: "Feb 2024 \u2014 Jan 2027",
     place: "Istanbul, T\u00fcrkiye",
     primary: true,
     lines: [
-      "Researching reinforcement learning for trading in financial markets: a recurrent PPO agent for BTC perpetual futures, evaluated with an expanding walk-forward design",
+      "Researching reinforcement learning for decision-making under uncertainty in financial markets, evaluated out of sample with an expanding walk-forward design",
       "TA for a PhD-level stochastic modelling course and for Introduction to Data Analysis, Decision Making Under Uncertainty, Introduction to Management, and International Business (400+ students in total)",
       "Ran recitations, graded exams, gave feedback, and supported student projects",
     ],
@@ -110,9 +110,10 @@ const experience: Entry[] = [
     dates: "Jun 2023 \u2014 Dec 2023",
     place: "Edinburgh, UK",
     lines: [
-      "Built a Python automation that scraped and structured court rolls and cross-matched 260,000+ entries to surface high-potential leads; built Tableau dashboards enriched with Companies House API data",
-      "Automated the full weekly workflow (scrape \u2192 structure \u2192 analysis \u2192 visualization), replacing roughly two days of manual work",
-      "Automated a pipeline that pulls commercial property data from 5 online sources, consolidates it into databases, and cross-checks it against Scottish Assessors records to identify owners; still run weekly by the firm",
+      "Conceived, single-handedly built and fully automated two Python data pipelines for the business development team",
+      "Court rolls pipeline: scrapes Scottish sheriff court rolls weekly (11,000+ cases), enriches each pursuer and defender through the Companies House API, and charts the most active parties, solicitors and industries",
+      "Commercial property pipeline: scrapes four property agents and matches listings to the 260,748-record Scottish Assessors valuation roll to identify owners, rateable values and rates liability; feeds a Tableau dashboard",
+      "Both pipelines are still run weekly by the firm; after the contract, maintained them as a freelancer when needed",
     ],
   },
   {
@@ -158,16 +159,20 @@ const experience: Entry[] = [
 
 const skills: { heading: string; items: string[] }[] = [
   {
-    heading: "Quantitative",
+    heading: "Operations Research & Statistics",
     items: [
-      "Reinforcement Learning (PPO)",
-      "Stochastic Processes",
-      "Probability",
-      "Statistics",
-      "Stochastic Optimization",
+      "Mathematical Optimization (LP, MILP)",
+      "Heuristics",
+      "Simulation",
+      "Markov Chains & MDPs",
       "Dynamic Programming",
+      "Stochastic Optimization",
+      "Stochastic Processes",
+      "Reinforcement Learning",
+      "Statistics",
       "Time-Series Analysis",
-      "Backtesting",
+      "Gurobi",
+      "CPLEX",
     ],
   },
   {
@@ -191,8 +196,8 @@ const skills: { heading: string; items: string[] }[] = [
     ],
   },
   {
-    heading: "Market Data",
-    items: ["WebSocket / REST data capture", "Level-2 order-book reconstruction"],
+    heading: "Cloud Data Platforms",
+    items: ["Snowflake", "BigQuery", "Databricks", "dbt"],
   },
   {
     heading: "Analytics",
@@ -201,11 +206,13 @@ const skills: { heading: string; items: string[] }[] = [
       "Optimisation",
       "Simulation",
       "Statistical analysis",
+      "Data modelling",
+      "A/B testing",
     ],
   },
   {
     heading: "BI / Visualisation",
-    items: ["Tableau", "Power BI", "Apache Superset", "matplotlib", "seaborn"],
+    items: ["Tableau", "Power BI", "Looker", "Omni", "matplotlib", "seaborn"],
   },
   {
     heading: "Cloud & Automation",
@@ -216,21 +223,20 @@ const skills: { heading: string; items: string[] }[] = [
       "Docker (some hands-on experience)",
       "Self-hosted Linux servers",
       "REST API integration",
-      "n8n",
       "Web scraping",
       "Python automation pipelines",
     ],
   },
   {
     heading: "AI-Assisted Development",
-    items: ["Claude Code", "Codex", "Opencode"],
+    items: ["Claude Code", "Codex", "Antigravity CLI", "Opencode"],
   },
 ];
 
 const languages = [
   { name: "Azerbaijani", level: "Native", primary: true },
   { name: "Turkish", level: "Native", primary: true },
-  { name: "English", level: "C1 - Proficient", primary: true },
+  { name: "English", level: "C2 - Proficient", primary: true },
   { name: "Dutch", level: "A2 - actively learning", primary: false },
 ];
 
@@ -246,46 +252,21 @@ const hobbies = ["Calisthenics & fitness", "Running", "Philosophy", "Neuroscienc
   />
   <!-- Profile -->
   <section class="mb-10">
-    <h1 class="text-3xl font-bold mb-4">About Me</h1>
+    <div class="mb-4 flex flex-wrap items-baseline justify-between gap-3">
+      <h1 class="text-3xl font-bold">About Me</h1>
+      <a href="/Elvin_Zeynalli_CV.pdf" class="btn btn-outline btn-sm" download>Download CV (PDF)</a>
+    </div>
     <p class="text-base-content/80 leading-relaxed text-justify">
-      I'm a quantitative researcher and PhD candidate in Business Analytics & Operations
-      Management at Sabanci University. My research applies reinforcement learning to
-      quantitative finance problems: optimal trading, optimal execution, and portfolio
-      optimisation. I also study market-regime learning and financial-market simulation, and
-      build automated algorithmic trading strategies.
+      I'm a business analyst based in Amsterdam, with an MSc in Business Analytics from the
+      University of Edinburgh and a PhD in progress in Business Analytics &amp; Operations
+      Management at Sabanci University. I work across descriptive, predictive and prescriptive
+      analytics: building end-to-end data pipelines, analysing the data, and turning the results
+      into insights that support business decisions.
     </p>
     <p class="text-base-content/80 leading-relaxed text-justify mt-3">
-      With an MSc in Business Analytics from the University of Edinburgh, I also work as a
-      business analyst: turning multi-source data into automated pipelines, dashboards, and
-      decision-ready analysis.
+      My academic work centres on operations research and decision-making under uncertainty:
+      mathematical optimisation, simulation, dynamic programming and reinforcement learning.
     </p>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- Research -->
-  <section class="mb-10">
-    <h2 class="text-2xl font-bold mb-6">Research</h2>
-    <h3 class="font-bold text-lg">Recurrent PPO for Optimal Trading of Bitcoin Perpetual Futures</h3>
-    <p class="text-sm text-base-content/50 mb-3">PhD thesis, chapter one</p>
-    <p class="text-sm text-base-content/75 leading-relaxed text-justify">
-      A recurrent PPO agent (LSTM actor and critic) chooses a short, flat, or long position every
-      hour in BitMEX XBTUSD perpetual futures, observing the market over horizons from one hour to
-      one year and rewarded with the differential Sharpe ratio. It is retrained every year and
-      evaluated on the following year in an expanding walk-forward design (2021 to August 2026),
-      averaged over ten random initialisations.
-    </p>
-    <ul class="mt-3 space-y-1.5 text-sm text-base-content/75 text-justify list-disc pl-4 marker:text-primary/40">
-      <li>
-        In the frictionless baseline, the agent reached a 89.7% CAGR and a 1.39 Sharpe ratio,
-        against 14.8% and 0.53 for buy and hold and 33.5% and 0.78 for time-series momentum, the
-        strongest benchmark, and was profitable in every test year on average.
-      </li>
-      <li>
-        The baseline excludes fees, slippage, and funding payments; a realistic cost setup is in
-        progress and portfolio-level work follows.
-      </li>
-    </ul>
   </section>
 
   <div class="divider"></div>
@@ -312,11 +293,43 @@ const hobbies = ["Calisthenics & fitness", "Running", "Philosophy", "Neuroscienc
         </ul>
       </div>
 
+      <div class="relative pl-6 border-l-2 border-primary/30">
+        <div class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-primary"></div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
+          <div>
+            <h3 class="font-bold text-lg">
+              <a href="/projects/commercial-property-pipeline" class="hover:text-primary transition-colors">Commercial Property Intelligence Pipeline</a>
+            </h3>
+            <p class="text-sm text-base-content/60">Chamberlain McBain &middot; still run weekly</p>
+          </div>
+          <p class="text-sm text-base-content/50 sm:text-right shrink-0">2023</p>
+        </div>
+        <p class="mt-2 text-sm text-base-content/75 text-justify">
+          Automated Python pipeline that scrapes four commercial property agents and matches listings to the 260,748-record Scottish Assessors valuation roll to identify owners, rateable values and business-rates liability; feeds a Tableau dashboard.
+        </p>
+      </div>
+
+      <div class="relative pl-6 border-l-2 border-primary/30">
+        <div class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-primary"></div>
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
+          <div>
+            <h3 class="font-bold text-lg">
+              <a href="/projects/court-rolls-pipeline" class="hover:text-primary transition-colors">Court Rolls Lead Generation Pipeline</a>
+            </h3>
+            <p class="text-sm text-base-content/60">Chamberlain McBain &middot; still run weekly</p>
+          </div>
+          <p class="text-sm text-base-content/50 sm:text-right shrink-0">2023</p>
+        </div>
+        <p class="mt-2 text-sm text-base-content/75 text-justify">
+          Automated Python pipeline that scrapes Scottish sheriff court rolls weekly (11,000+ cases), enriches each party through the Companies House API, and charts the most active pursuers, defenders, solicitors and industries.
+        </p>
+      </div>
+
       <div class="relative pl-6 border-l-2 border-base-300">
         <div class="absolute -left-[7px] top-1.5 w-3 h-3 rounded-full bg-base-300"></div>
         <div class="flex flex-col sm:flex-row sm:justify-between sm:items-start gap-1">
           <h3 class="font-bold text-lg">
-            <a href="/blog/uk-cities-high-tech-potential" class="hover:text-primary transition-colors">Non-capital UK Cities with High-tech Potential</a>
+            <a href="/blog/uk_cities_tech_potential" class="hover:text-primary transition-colors">Non-capital UK Cities with High-tech Potential</a>
           </h3>
           <p class="text-sm text-base-content/50 sm:text-right shrink-0">Jan 2023</p>
         </div>

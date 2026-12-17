@@ -6,7 +6,10 @@ import ProjectCard from "@/components/ProjectCard.astro";
 import getSortedPosts from "@/utils/getSortedPosts";
 import getSortedProjects from "@/utils/getSortedProjects";
 
-const recentPosts = getSortedPosts(await getCollection("blog")).slice(0, 4);
+// The home page leads with analytics, OR and automation; the financial-market research posts stay in the blog.
+const recentPosts = getSortedPosts(
+  await getCollection("blog", ({ data }) => data.category !== "Research")
+).slice(0, 4);
 
 const allProjects = getSortedProjects(await getCollection("projects"));
 const featuredProjects = allProjects.filter(p => p.data.featured);
@@ -21,11 +24,11 @@ const shownProjects = (
     <div class="text-sm text-base-content/50 mb-2">Hello</div>
     <h1 class="text-4xl font-bold mb-2">I'm Elvin Zeynalli</h1>
     <p class="text-lg text-base-content/70 mb-6 leading-relaxed">
-      Quantitative Researcher · Business Analyst
+      Business Analyst · Operations Research
     </p>
 
     <div class="text-sm text-base-content/60">
-      Currently: PhD candidate at Sabanci University, researching reinforcement learning for trading in financial markets, and building Portafel, a financial research platform.
+      Business analyst based in Amsterdam. PhD candidate in Business Analytics &amp; Operations Management at Sabanci University.
     </div>
 
     <div class="flex gap-3 mt-8 flex-wrap">

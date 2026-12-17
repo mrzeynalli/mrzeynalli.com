@@ -11,7 +11,7 @@ tags:
   - Machine Learning
   - Binance
   - Python
-category: Quant Research
+category: Research
 description: "A research-oriented overview of how a Gaussian Mixture Hidden Markov Model can be used for BTC regime learning, with focus on theory, structure, and practical limitations."
 ---
 

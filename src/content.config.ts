@@ -21,7 +21,7 @@ const blog = defineCollection({
       canonicalURL: z.string().optional(),
       hideEditPost: z.boolean().optional(),
       timezone: z.string().optional(),
-      category: z.enum(["Analytics", "Quant Research", "Automation"]).optional(),
+      category: z.enum(["Analytics", "Operations Research", "Research", "Automation"]).optional(),
     }),
 });
 
@@ -32,8 +32,9 @@ const projects = defineCollection({
       title: z.string(),
       tagline: z.string(),
       description: z.string(),
-      // "live" = publicly reachable, "wip" = running but not exposed, "archived" = no longer maintained
-      status: z.enum(["live", "wip", "archived"]).default("wip"),
+      // "live" = publicly reachable, "in-use" = running inside an organisation (not public),
+      // "wip" = running but not exposed, "archived" = no longer maintained
+      status: z.enum(["live", "in-use", "wip", "archived"]).default("wip"),
       startDate: z.date(),
       stack: z.array(z.string()).default([]),
       liveUrl: z.string().url().optional(),

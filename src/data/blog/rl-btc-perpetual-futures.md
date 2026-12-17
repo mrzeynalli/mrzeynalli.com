@@ -3,7 +3,7 @@ author: Elvin Zeynalli
 pubDatetime: 2026-11-01T12:00:00+04:00
 title: "Learning to Trade Bitcoin Perpetual Futures with Recurrent PPO"
 postSlug: rl-btc-perpetual-futures
-featured: true
+featured: false
 draft: false
 tags:
   - Reinforcement Learning
@@ -13,7 +13,7 @@ tags:
   - Bitcoin
   - Perpetual Futures
   - Python
-category: Quant Research
+category: Research
 description: "A recurrent PPO agent chooses a short, flat, or long Bitcoin perpetual position every hour. Retrained annually and evaluated over five and a half years, it stays profitable in every calendar year and outperforms buy and hold and established technical rules on a risk adjusted basis."
 ---
 

@@ -4,6 +4,8 @@
     { "source": "/posts", "destination": "/blog", "permanent": true },
     { "source": "/posts/:slug*", "destination": "/blog/:slug*", "permanent": true },
     { "source": "/projects/cibim", "destination": "/projects/portafel", "permanent": true },
-    { "source": "/blog/cibim", "destination": "/blog/portafel", "permanent": true }
+    { "source": "/blog/cibim", "destination": "/blog/portafel", "permanent": true },
+    { "source": "/quant-research", "destination": "/blog", "permanent": true },
+    { "source": "/quant-research/:path*", "destination": "/blog", "permanent": true }
   ]
 }

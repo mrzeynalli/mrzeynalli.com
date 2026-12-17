@@ -3,7 +3,7 @@ author: Elvin Zeynalli
 pubDatetime: 2026-01-12T12:00:00+03:00
 title: "Teaching a Machine to Stock ATMs: Deep Reinforcement Learning for Cash Demand Forecasting"
 postSlug: atm-cash-demand-forecasting-ddpg
-featured: false
+featured: true
 draft: false
 tags:
   - Reinforcement Learning
@@ -14,7 +14,7 @@ tags:
   - Operations Research
   - Machine Learning
   - Python
-category: Quant Research
+category: Operations Research
 description: "A PhD course project applying the Deep Deterministic Policy Gradient (DDPG) algorithm to ATM cash demand forecasting. The problem is framed as a continuous Markov Decision Process, evaluated against industry benchmarks on the 111-ATM NN5 dataset."
 ---
 

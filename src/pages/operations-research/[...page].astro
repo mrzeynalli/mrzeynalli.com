@@ -1,0 +1,38 @@
+---
+import type { GetStaticPaths } from "astro";
+import { getCollection } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import HorizontalCard from "@/components/HorizontalCard.astro";
+import getSortedPosts from "@/utils/getSortedPosts";
+import { SITE } from "@/config";
+
+export const getStaticPaths = (() => {
+  return [{ params: { page: undefined } }];
+}) satisfies GetStaticPaths;
+
+const posts = await getCollection(
+  "blog",
+  ({ data }) => data.category === "Operations Research"
+);
+const sortedPosts = getSortedPosts(posts);
+---
+
+<BaseLayout
+  title={`Operations Research | ${SITE.title}`}
+  description="Optimisation, forecasting and sequential decision-making under uncertainty."
+  sideBarActiveItemID="operations-research"
+>
+  <h1 class="text-3xl font-bold mb-2">Operations Research</h1>
+  <p class="text-base-content/60 mb-8">
+    Optimisation, forecasting and sequential decision-making under uncertainty.
+  </p>
+
+  {
+    sortedPosts.map((post, i) => (
+      <>
+        <HorizontalCard {...post} />
+        {i < sortedPosts.length - 1 && <div class="divider my-1" />}
+      </>
+    ))
+  }
+</BaseLayout>

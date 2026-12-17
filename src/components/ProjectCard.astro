@@ -12,12 +12,14 @@ const href = `/projects/${project.id}`;
 
 const statusLabel = {
   live: "Live",
+  "in-use": "In use",
   wip: "In progress",
   archived: "Archived",
 }[status];
 
 const statusClass = {
   live: "badge-success",
+  "in-use": "badge-info",
   wip: "badge-warning",
   archived: "badge-ghost",
 }[status];
